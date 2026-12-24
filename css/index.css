@@ -86,7 +86,10 @@ body {
 /* ========== PAGE TRANSITION ========== */
 #breaker,
 #breaker-two {
+    top: 0;
+    left: 0;
     height: 100vh;
+    height: 100dvh;
     width: 200%;
     background: var(--accent);
     display: none;
@@ -606,11 +609,6 @@ body {
         padding: 0 24px;
     }
 
-    #breaker,
-    #breaker-two {
-        height: 50vh;
-    }
-
     /* About */
     .about-main {
         flex-direction: column-reverse;
@@ -710,11 +708,6 @@ body {
         flex-direction: row;
         padding: 10px;
         justify-content: center;
-    }
-
-    #breaker,
-    #breaker-two {
-        height: 50vh;
     }
 
     /* About */
